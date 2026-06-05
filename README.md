@@ -14,6 +14,8 @@ Docker Sandboxes
         -> grill-me
         -> to-prd
         -> prd-to-plan
+        -> architecture-principles
+        -> glossary/LANGUAGE.md
 ```
 
 The kit injects reusable workflow skills into the sandbox workspace so Codex can discover them as repo-scoped skills.
@@ -133,6 +135,12 @@ Then ask Codex to implement a specific phase:
 Implement Phase 1 from plans/my-feature.md.
 ```
 
+```text
+$architecture-principles Review this design for module depth and interface clarity: ...
+```
+
+Use this when designing, implementing, or reviewing architecture tradeoffs. The bundled `glossary/LANGUAGE.md` keeps the skill's module/interface vocabulary consistent.
+
 ## Prompting Best Practices
 
 Codex works best with a clear task boundary. A good prompt includes:
@@ -172,6 +180,9 @@ The V1 kit spec intentionally has no:
 - `grill-me`: stress-test and clarify a rough plan through focused questions.
 - `to-prd`: synthesize the current conversation into a PRD saved under `prd/`.
 - `prd-to-plan`: turn a PRD into phased tracer-bullet implementation work under `plans/`.
+- `architecture-principles`: apply module/interface architecture principles during design, implementation, and review.
+
+The `glossary/LANGUAGE.md` file is bundled as shared vocabulary used by `architecture-principles`; it is not a standalone skill.
 
 After the initial import, the copies in this repository are the maintained source for bundled skill updates.
 

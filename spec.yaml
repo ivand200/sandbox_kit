@@ -2,4 +2,4 @@ schemaVersion: "1"
 kind: mixin
 name: codex-skill-workflow
 displayName: Codex Skill Workflow
-description: Project-scoped Codex skill workflow kit for clarifying ideas, writing PRDs, and planning implementation.
+description: Project-scoped Codex skill workflow kit for clarifying ideas, writing PRDs, planning implementation, and reviewing architecture.

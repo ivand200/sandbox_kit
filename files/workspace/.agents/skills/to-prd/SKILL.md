@@ -47,6 +47,16 @@ A list of implementation decisions that were made. This can include:
 
 Do NOT include specific file paths or code snippets. They may end up being outdated very quickly.
 
+## Testing Decisions
+
+A list of testing decisions that define the smallest useful proof of correctness. Include:
+
+- What makes a good test for this feature: it checks external behavior at a caller-visible seam, not implementation details
+- The 1-3 critical claims that must be proven
+- For each claim: oracle type (`specified`, `contract`, `metamorphic`, or `human`), seam, check, and failure it catches
+- Which modules/interfaces will be tested
+- Prior art for the tests (i.e. similar types of tests in the codebase)
+
 ## Out of Scope
 
 A description of the things that are out of scope for this PRD.

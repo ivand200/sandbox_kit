@@ -7,6 +7,7 @@ description: Turn a PRD into a multi-phase implementation plan using tracer-bull
 
 Break a PRD into a phased implementation plan using vertical slices (tracer bullets). Output is a Markdown file in `./plans/`.
 Use skill `architecture-principles` to evaluate architectural decisions during slicing.
+Use the PRD's Testing Decisions to turn critical claims into phase acceptance criteria.
 
 ## Process
 
@@ -83,6 +84,7 @@ Durable decisions that apply across all phases:
 ### What to build
 
 A concise description of this vertical slice. Describe the end-to-end behavior, not layer-by-layer implementation.
+Avoid specific file paths or code snippets — they go stale fast.
 
 ### Acceptance criteria
 
@@ -106,3 +108,5 @@ A concise description of this vertical slice. Describe the end-to-end behavior, 
 
 <!-- Repeat for each phase -->
 </plan-template>
+
+Do NOT close or modify any parent issue.
